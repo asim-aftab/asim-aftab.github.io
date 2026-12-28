@@ -1,0 +1,13 @@
+/* shown between pages, see go.js */
+#opening{position:fixed;inset:0;z-index:99;overflow:hidden;display:grid;place-items:center;color:var(--ink);cursor:progress}
+#opening .spread{position:absolute;inset:0;background:var(--to)}
+#opening .mid{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px;padding:24px;text-align:center}
+#opening .hops{position:relative;width:268px;height:104px}
+#opening .hops b{position:absolute;left:0;bottom:10px;width:44px;height:30px;border:3px solid var(--ink);border-radius:9px;background:#fff}
+#opening b:nth-child(2){left:56px}#opening b:nth-child(3){left:112px}#opening b:nth-child(4){left:168px}#opening b:nth-child(5){left:224px}
+#opening .hops span{position:absolute;left:7px;bottom:40px}
+#opening .hops span i{display:block;width:30px;height:30px;border:3px solid var(--ink);border-radius:50%;background:linear-gradient(115deg,#fff 38%,var(--ink) 38% 60%,#fff 60%)}
+#opening p{margin:0;max-width:20ch;font-family:inherit;font-weight:750;font-size:clamp(26px,3vw,40px);line-height:1.15;letter-spacing:-.02em}
+#opening button{margin:0;min-height:54px;padding:0 22px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit;font-weight:700;font-size:18px;line-height:1;cursor:pointer}#opening button[hidden]{display:none}
+@media(min-width:900px){#opening .hops{transform:scale(1.5);margin-bottom:22px}}
+@media print{#opening{display:none}}

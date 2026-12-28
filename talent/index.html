@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Talent Insights, by Asim Aftab</title>
+<meta name="description" content="How a year of short feedback became themes, strengths and growth areas at PwC Middle East. Try it with made-up data.">
+<link rel="canonical" href="https://asim-aftab.github.io/talent/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Talent Insights, by Asim Aftab">
+<meta property="og:description" content="How a year of short feedback became themes, strengths and growth areas at PwC Middle East. Try it with made-up data.">
+<meta property="og:url" content="https://asim-aftab.github.io/talent/">
+<meta property="og:image" content="https://asim-aftab.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..900&display=swap">
+<link rel="stylesheet" href="project.css">
+<link rel="stylesheet" href="talent.css">
+<link rel="stylesheet" href="../glass.css">
+<link rel="stylesheet" href="talent-glass.css">
+<link rel="stylesheet" href="../sound.css">
+<link rel="stylesheet" href="../go.css">
+</head>
+<body>
+
+<header id="top" class="orange">
+  <nav class="bar"><a href="../index.html">Back to all projects</a><span>Asim Aftab</span></nav>
+  <div class="open">
+    <h1>From “good job” to feedback you can grow from.</h1>
+    <div><p>AI Talent Insights turns a year of feedback into clear themes, strengths and growth areas. The idea, the research and the roadmap were mine, and I led it at PwC Middle East.</p>
+    <a class="go" href="#try">Try it with made-up data</a></div>
+  </div>
+  <div id="slips" aria-hidden="true"></div>
+</header>
+
+<section id="facts" aria-label="Facts">
+  <dl>
+    <div><dt>My role</dt><dd>Senior Product and Strategy Lead</dd></div>
+    <div><dt>Where</dt><dd>PwC Middle East, 13K+ users in 12 countries</dd></div>
+    <div><dt>Feedback each year</dt><dd>120K to 130K requests, 115K to 117K completed</dd></div>
+    <div><dt>Result</dt><dd>32% less effort spent reviewing feedback, 88% of users satisfied</dd></div>
+  </dl>
+</section>
+
+<section id="problem">
+  <div class="two"><h2>Plenty of feedback. Nothing came of it.</h2>
+  <p>People completed more than 115,000 pieces of feedback a year. Many of them said “good job” or “well done”. Career coaches read through it all by hand before performance reviews and career roundtables, and very little of it helped anyone grow.</p></div>
+  <canvas id="year" role="img" aria-label="1,150 small marks. Each one stands for 100 pieces of feedback."></canvas>
+  <p class="small">One year. Each mark is 100 pieces of feedback.</p>
+</section>
+
+<section id="hard" class="ink">
+  <h2>First, I had to convince people it could work.</h2>
+  <p>I wanted AI to read all that feedback and show each person what it said about them. The hardest part was getting people to believe it was possible, and that it would lead to results.</p>
+</section>
+
+<section id="first" class="sun">
+  <div class="two"><h2>Before any AI, I fixed the feedback.</h2>
+  <div><p>AI can’t find much in “good job”. If thin feedback goes in, thin answers come out. So I set a minimum of 180 characters.</p>
+  <p>Why 180? It takes at least two or three sentences to say something useful.</p></div></div>
+  <div id="ruler">
+    <p id="said"></p>
+    <div id="found"><h3>What the AI can find</h3><ul></ul></div>
+    <div class="drag"><label for="len">Drag to write more</label><output id="n" for="len"></output><div class="rail"><input type="range" id="len" min="8" max="192" value="9"><i>180</i></div></div>
+  </div>
+  <div class="two low"><h3>That’s how I won people over.</h3>
+  <div><p>This got the biggest pushback of all. Writing more takes more time, and people weren’t ready to ask that of others. So I showed them. I put the results of short and longer feedback in front of them, and they could see how much more the longer one gave back. That convinced them.</p>
+  <p>The feedback got better, and it became the base for everything that followed.</p></div></div>
+</section>
+
+<section id="built">
+  <h2>One view of what people keep telling you.</h2>
+  <div class="three"><p><b>Themes</b> What comes up again and again in your feedback.</p><p><b>Strengths and growth areas</b> A short summary of each.</p><p><b>You and your peers</b> How often a theme appears in your feedback compared with theirs.</p></div>
+  <p class="last">I also decided that every answer had to be tied to the PwC Professional framework and its six pillars. That kept the AI to the behaviours the firm already asked for.</p>
+</section>
+
+<section id="try" class="sky" data-step="start">
+  <div class="head"><div><h2 id="ask" tabindex="-1">You’re Priya’s career coach.</h2><p id="say" aria-live="polite">Her review is tomorrow, and she has 20 pieces of feedback.</p></div>
+  <div class="acts"><button id="readall">Read it all</button><button id="show" class="solid">Show me the insights</button></div></div>
+  <div id="stage">
+    <div id="notes"></div>
+    <div id="board" hidden>
+      <div id="rows"></div>
+      <div id="side" tabindex="-1" aria-live="polite"></div>
+      <div id="fly" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div id="rule" hidden><p id="moral">Now swap her feedback for “good job”.</p><button id="min" role="switch" aria-checked="true"><i></i><span>180-character minimum</span></button><button id="over">Start again</button></div>
+  <p class="small">Priya and her feedback are made up. This is a rebuilt example, not the PwC product.</p>
+</section>
+
+<section id="trust">
+  <div class="two"><h2>People checked the AI’s work.</h2>
+  <p>I defined what feedback went into the system and how. I worked with the AI governance team on the data privacy rules. Then I checked the answers against the original feedback, looking for anything the AI had made up. The AI development team chose and built the model, and tested it again and again.</p></div>
+</section>
+
+<section id="plan" class="lilac">
+  <div class="two"><h2>I planned three years, and started with one piece.</h2>
+  <p>The full plan was to bring feedback, Workday, recognition and performance management into one system. Leadership wanted to see the first part early, so I started with feedback alone. Mid-year check-ins came next. The rest was still on the roadmap when I left.</p></div>
+  <ol id="pieces"><li class="done"><b>Feedback</b>Delivered</li><li class="done"><b>Mid-year check-ins</b>Delivered</li><li><b>Workday</b>Planned</li><li><b>Recognition</b>Planned</li><li><b>Performance management</b>Planned</li></ol>
+</section>
+
+<section id="result" class="mint">
+  <h2>32% less effort, tested with real career coaches.</h2>
+  <div id="bars"><p><span>By hand</span><i style="--v:100%"></i></p><p><span>With the dashboard</span><i style="--v:68%"><em>32% less</em></i></p></div>
+  <p class="big">We ran a time and motion study with 15 to 20 career coaches. First they reviewed feedback by hand, then with the dashboard. The work took 32% less effort. And 88% of users were satisfied.</p>
+</section>
+
+<section id="learned" class="ink">
+  <h2>You don’t always need a new product.</h2>
+  <p>This project showed me what becomes possible when you build AI into products people already use. My mind has been running wild with ideas ever since.</p>
+</section>
+
+<section id="apart">
+  <div class="two"><h2>What else I did at PwC.</h2><p>AI Talent Insights was one part of my role there, from December 2024 to September 2026.</p></div>
+  <h3>Products</h3>
+  <dl>
+    <div><dt>Feedback platform</dt><dd>The place all that feedback came from, on web and mobile. I simplified the process and owned the mobile requirements and testing.</dd></div>
+    <div><dt>Coaching agent</dt><dd>A simple AI agent that helps career coaches prepare questions, and suggests learning linked to a person’s skills. The coach always makes the call.</dd></div>
+    <div><dt>Growth Centre and AI Growth Coach</dt><dd>A global learning platform I looked after for the Middle East. I ran the AI Growth Coach pilot with a focus group and sent what we learned to the global team. Everyone had adopted it within 3 months, with 6.5K+ monthly users and 87% satisfaction.</dd></div>
+    <div><dt>Skills platform</dt><dd>I was the Middle East product expert on what to build, how to launch it and how to get people using it.</dd></div>
+    <div><dt>Firmwide digital platform</dt><dd>One place for policies, content and knowledge. I owned the content. It reached 100% adoption.</dd></div>
+    <div><dt>Wellbeing information system</dt><dd>Built with the benefits and mental health teams, so wellbeing programmes are easier to create, manage and find.</dd></div>
+    <div><dt>Offboarding</dt><dd>A clearer process for people leaving, with its own email journey. It went live before I left.</dd></div>
+  </dl>
+  <h3>Getting people to use them</h3>
+  <dl>
+    <div><dt>Campaigns</dt><dd>78K messages in one year, with an 89% open rate and a 10% click rate. I tested versions against each other and sent the winner.</dd></div>
+    <div><dt>AI training</dt><dd>I trained my team of 15 to 20 people on AI, and wrote an AI learning curriculum for the wider business unit.</dd></div>
+    <div><dt>Digital skills</dt><dd>I created 6 digital upskilling programmes on working together online.</dd></div>
+    <div><dt>Playbooks</dt><dd>I wrote the career coaching and feedback playbooks.</dd></div>
+    <div><dt>Other PwC countries</dt><dd>I presented our talent products to other PwC countries, so they could use them too.</dd></div>
+  </dl>
+</section>
+
+<footer class="orange"><a class="next" href="../zone/index.html"><span>Next</span>SAP Work Zone, one front door for IBM</a><a href="../index.html">Back to all projects</a></footer>
+<script src="../sound.js"></script>
+<script src="../go.js"></script>
+<script src="feedback.js"></script>
+<script src="talent.js"></script>
+</body>
+</html>

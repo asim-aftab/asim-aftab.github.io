@@ -1,0 +1,14 @@
+/* the glass look for the whole site. Loaded last: looks only, no animation or script changes.
+   Solid colour shapes sit behind each panel, because glass needs something to show through it. */
+:root{--g:rgba(255,255,255,.5);--gs:rgba(255,255,255,.66);--line:rgba(255,255,255,.88);--soft:rgba(20,24,43,.15);--sh:0 14px 36px -12px rgba(20,24,43,.28),inset 0 1px 0 #fff;--blur:blur(22px) saturate(1.5)}
+.panel,.open>div,#facts dl{border:2px solid var(--line);border-radius:18px;padding:clamp(18px,2vw,30px);background:var(--gs);box-shadow:var(--sh);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.open p,.panel p,.panel dd,.panel{font-weight:500}.small{font-weight:550}
+.go,.solid,.full{line-height:1.15;text-align:center}.open .go{padding-inline:18px}
+#facts{color:var(--ink)}#facts dt{font-weight:600}
+.rows,#built>dl,#apart>dl{padding:6px clamp(18px,2.4vw,36px);border:2px solid var(--line);border-radius:18px;background:var(--gs);box-shadow:var(--sh);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.rows>div,#built>dl>div,#apart>dl>div{border-top-color:var(--soft)!important}.rows>div:first-child,#built>dl>div:first-child,#apart>dl>div:first-child{border-top:0!important}.rows dd,#built dd,#apart dd{font-weight:500}
+.win{background:var(--gs);border-color:var(--line);box-shadow:var(--sh);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}.task{border-bottom-color:var(--soft)}
+.steps button,.tabs button,#swap button,#send button{background-color:rgba(255,255,255,.6)}.steps [aria-pressed=true],.tabs [aria-pressed=true],#swap [aria-pressed=true]{background-color:var(--ink)}
+@media(hover:hover){:is(.steps,.tabs,#swap) button:hover{background-color:var(--ink)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--g:rgba(255,255,255,.86);--gs:rgba(255,255,255,.92)}}
+@media(prefers-reduced-transparency:reduce){:root{--g:#fff;--gs:#fff;--blur:none}}

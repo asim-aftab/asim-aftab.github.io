@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asim Aftab, product manager</title>
+<meta name="description" content="A portfolio you can push, drag, type and tap. Five projects from PwC, IBM and PHQ Global, each one a small working thing.">
+<link rel="canonical" href="https://asim-aftab.github.io/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Asim Aftab, product manager">
+<meta property="og:description" content="A portfolio you can push, drag, type and tap. Five projects from PwC, IBM and PHQ Global, each one a small working thing.">
+<meta property="og:url" content="https://asim-aftab.github.io/">
+<meta property="og:image" content="https://asim-aftab.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="glass.css">
+<link rel="stylesheet" href="home-glass.css">
+<link rel="stylesheet" href="welcome.css">
+<link rel="stylesheet" href="sound.css">
+<link rel="stylesheet" href="go.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<section id="hero" aria-label="Asim Aftab">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="tag" hidden></div>
+  <div id="open"><h1 id="say1">Welcome to my portfolio.</h1>
+  <p id="sub">I’m Asim Aftab, a product manager by heart and a builder by nature.</p>
+  <p id="how">Most portfolios want you to read. This one wants you to press things. So push, drag, type and tap. If it looks like a button, it probably is.</p>
+  <p id="note"></p>
+  <button id="push" class="solid">Give it a push</button><a class="cv" href="Asim_Aftab_CV.pdf" download="Asim_Aftab_CV.pdf">Download my CV</a></div>
+  <nav id="ways" aria-label="Projects"><a href="#feedback"><b>AI Talent Insights</b><span>PwC</span></a><a href="#payslip"><b>SAP Work Zone</b><span>One front door, IBM</span></a><a href="#firstday"><b>Start at IBM</b><span>Onboarding platform</span></a><a href="#frame"><b>Campaign catalyst</b><span>Platform, IBM</span></a><a href="#ask"><b>Building PHQ</b><span>Performance HQ</span></a></nav>
+  <div id="white"></div>
+</section>
+
+<section id="feedback" aria-label="Give feedback">
+  <div class="bar"><a href="#me">Asim Aftab</a><a href="#contact">Contact</a></div>
+  <div id="paper">
+    <label class="sr" for="words">Give a colleague some feedback</label>
+    <textarea id="words" spellcheck="false" maxlength="420" placeholder="Give a colleague some feedback. Or ask me to write it for you."></textarea>
+    <div id="read" aria-live="polite"></div>
+    <div id="mirror" aria-hidden="true"></div>
+  </div>
+  <div id="sorted" aria-live="polite">
+    <div><h3>Themes</h3><ul id="themes"></ul></div><div><h3>Strengths</h3><ul id="strengths"></ul></div><div><h3>Growth</h3><ul id="gaps"></ul></div>
+  </div>
+  <div id="meter"><i></i></div>
+  <div id="reply">
+    <img src="asim.webp" alt="Asim Aftab" width="72" height="72">
+    <p id="line" aria-live="polite">Hi, I’m Asim. Write what you’d normally write.</p>
+    <p id="count"><b>0</b> of 180</p>
+    <div class="acts"><button id="write">Write it for me</button><button id="again" hidden>Try another</button></div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="under"><h3>AI Talent Insights, PwC</h3><div class="did"><p>Most feedback stopped at “good job”, and nobody could grow from it. So before adding any AI, I set a minimum of 180 characters. People worried about the extra time. But better feedback in meant better answers out, and the AI could finally show each person’s themes, strengths and growth areas.</p><p class="fact"><b>32%</b> less effort spent reviewing feedback, and <b>88%</b> of users satisfied.</p><p><a class="full" href="talent/index.html">See the full project</a></p></div></div>
+</section>
+
+<section id="payslip" class="sky">
+  <div class="top"><div><h2>Now find your payslip or mark your leave.</h2>
+  <p class="lead" id="hunt" aria-live="polite">They’re in two of these seven systems. Good luck.</p></div>
+  <button id="one" class="solid">Give me one front door</button></div>
+  <div id="desk"></div>
+  <div class="under">
+  <h3>SAP Work Zone, IBM</h3><div class="did"><p>IBM was going through one of its biggest transformations, moving from Workday to SAP SuccessFactors. I was brought in to make SAP Work Zone the front door to all of it. I compared the two systems screen by screen, then designed one place to enter more than six modules, so people didn’t have to learn where everything had moved.</p><p class="fact">Built for <b>250K+</b> users in 170+ countries.</p><p><a class="full" href="zone/index.html">See the full project</a></p></div></div>
+</section>
+
+<section id="firstday" class="sun">
+  <div class="top"><div><h2>It’s your first day.</h2>
+  <p class="lead">Twelve things to do, in twelve different places. Drag the handle to bring everyone into one system.</p></div>
+  <p id="days"><b>45</b> days until you’re up to speed</p></div>
+  <div class="slide"><label for="sort">Everyone’s own way</label><input id="sort" type="range" min="0" max="100" value="0" aria-label="From separate tasks to one path"><span>One path</span></div>
+  <div id="pile"><div id="sys"><b>Start at IBM</b></div><svg id="walk" aria-hidden="true"><path id="tangle"/><path id="track"/></svg></div>
+  <div id="askhr"><div><h3>Got a question? Ask AskHR.</h3><p>Tap one. The assistant answers what it can, and passes the rest to a person.</p><div id="qs"></div></div>
+  <div id="heard"><div id="reply2" aria-live="polite"><p class="you">Your question goes here</p></div><div id="tally"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="score">0 of 10 asked</p><button id="all">Ask all ten</button></div></div>
+  <div class="under">
+  <h3>Start at IBM</h3><div class="did"><p>New joiners at IBM were onboarded in 5 to 10 different ways. With my team, I turned them into Start at IBM, one platform that walks people from day one to fully up to speed. AskHR, the AI assistant inside it, answered about 70% of questions without a person stepping in.</p><p class="fact"><b>50K to 60K</b> new joiners a year, up to speed in 30 days instead of 45.</p><p><a class="full" href="start/index.html">See the full project</a></p></div></div>
+</section>
+
+<section id="frame">
+  <h2>Start a campaign.</h2>
+  <p class="lead" id="join">Nobody has joined yet. Pick a frame, wear it, and see what happens.</p>
+  <div id="wear"><div id="big"><img src="asim.webp" alt="Asim Aftab in a light jacket, smiling"><svg viewBox="0 0 400 400" aria-hidden="true"><defs><path id="arc" d="M 26 200 a 174 174 0 0 0 348 0"/></defs><circle cx="200" cy="200" r="178"/><text><textPath href="#arc" startOffset="50%" text-anchor="middle"></textPath></text></svg></div>
+  <div class="side"><div id="picks" role="group" aria-label="Frames"></div><div id="crowd" aria-hidden="true"></div></div></div>
+  <div class="under"><h3>Campaign catalyst platform, IBM</h3><div class="did"><p>Any team at IBM with a campaign could turn it into a frame that people wore on their profile photo. It runs on social proof: when people see others like them taking part, they want to join in. We used it most to lift the learning platform, where people earned Super Learner and Champion Learner frames and inspired others to start.</p><p class="fact"><b>290K+</b> downloads in 8 months, for 80+ internal clients. Learning rose <b>30%</b> in the first year and <b>20%</b> in the second.</p><p><a class="full" href="campaign/index.html">See the full project</a></p></div></div>
+</section>
+
+<section id="ask" class="mint">
+  <h2>Tell Playmaker what you need.</h2>
+  <p class="lead">Come as a client, a partner or a future Impact Leader. It asks two questions, then suggests a next step. Whether you take it is up to you.</p>
+  <div id="bot"><div id="talk" aria-live="polite"><p class="it">Hi, I’m Playmaker. What brings you to PHQ Global?</p></div>
+    <div id="know"><h3>What it has understood</h3><ul></ul></div>
+    <div id="chips"></div>
+    <form id="say"><label class="sr" for="q">Your message</label><input id="q" autocomplete="off" placeholder="Or say it your way"><button class="solid">Send</button></form></div>
+  <div class="under"><h3>PHQ Global (Performance HQ)</h3><div class="did"><p>I’m building PHQ Global, and I work on its AI side. Playmaker is the assistant on the website. Clients use it to work through what’s going wrong and see how PHQ could help. The next move stays with them. If they want to, they send it to PHQ, and someone from the team picks it up. Partners and future Impact Leaders use it too, and it guides them through the process of joining. And when it doesn’t know something, it says so. The version above is a small stand-in.</p><p class="fact">Live now at <a href="https://phqglobal.ai" target="_blank" rel="noopener">phqglobal.ai</a></p><p><a class="full" href="phq/index.html">See the full project</a></p></div></div>
+</section>
+
+<section id="me">
+  <img src="asim.webp" alt="Asim Aftab" loading="lazy">
+  <div><h2>A product manager by heart, a builder by nature.</h2>
+  <p class="big">I’m Asim. For 14+ years I’ve built workplace products at IBM and PwC that solve enterprise problems at scale, for up to 300K people at a time.</p>
+  <p class="big">I’ve led teams, run more than 20 Agile and Design Thinking workshops, and I mentor the people I work with.</p></div>
+</section>
+
+<section id="trail">
+  <h2>How I got here.</h2>
+  <div id="map"></div>
+</section>
+
+<section id="contact" class="sun">
+  <h2>Your turn. <span id="last">Say more than “good job”.</span></h2>
+  <p class="links"><a href="mailto:asimaftab88@gmail.com">Email me</a><a href="https://www.linkedin.com/in/asimaftab" target="_blank" rel="noopener">LinkedIn</a><a class="cv" href="Asim_Aftab_CV.pdf" download="Asim_Aftab_CV.pdf">Download my CV</a></p>
+  <p id="cvnote" role="status" hidden></p>
+  <p class="small">Everything you tried on this page uses made-up data, and nothing you type is sent anywhere.</p>
+</section>
+<script src="sound.js"></script>
+<script src="go.js"></script>
+<script src="app.js"></script>
+<script type="module" src="hero.js"></script>
+</body>
+</html>

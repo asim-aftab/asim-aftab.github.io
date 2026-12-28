@@ -1,0 +1,9 @@
+/* the sound button */
+#mute{position:absolute;z-index:40;top:22px;right:var(--edge);display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin:0;padding:0 16px 0 13px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:700 17px/1 "Figtree",sans-serif;cursor:pointer}
+#mute svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#mute :is(.w,.x){fill:none}#mute[aria-pressed=true] .x,#mute[aria-pressed=false] .w{display:none}
+#mute:focus-visible{outline:3px solid var(--ink);outline-offset:3px}@media(hover:hover){#mute:hover{background:var(--sun);color:var(--ink)}}#mute:active{transform:translateY(2px)}
+#mute.float{position:fixed;top:auto;bottom:16px;right:16px;width:48px;padding:0}#mute.float span{display:none}
+@media(max-width:600px){#mute{top:12px;right:12px;width:48px;padding:0}#mute span{display:none}#hero.run #open h1{max-width:min(9.5ch,calc(100% - 52px))}}
+@media print{#mute{display:none}}
+/* room for it beside the feedback buttons, which fill the bottom of the screen */
+#reply .acts{margin-right:max(0px,calc(76px - var(--edge)))}
